@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'sha256-lowQX3ob3vL/MlkoS3PJdUAelePNnBX1f8PzepWhnvM='; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Phoenix80 is now taking trade orders for Italian piadine. Explore three varieties from Riccione and contact our Milton Keynes team for prices and delivery.">
   <meta name="theme-color" content="#172219">
@@ -10,7 +11,7 @@
   <style>
     html { scroll-padding-top: 90px }
     .contact-card dd { overflow-wrap: anywhere }
-    .hero .eyebrow { font-size: 13px; letter-spacing: .2em; line-height: 1.5 }
+    .hero .eyebrow { font-size: 12px; letter-spacing: .2em; line-height: 1.5 }
     @media(max-width: 650px) {
       .hero h1 { font-size: clamp(36px, 11.6vw, 55px) }
       .hero .hero-copy { font-size: 16px; line-height: 1.55 }
@@ -20,14 +21,89 @@
       .site-header .header-cta { white-space: nowrap }
     }
     @media(max-width: 380px) {
-      .site-header .brand-mark { display: none }
+
       .section h2 { font-size: 38px }
     }
     @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+  html { scroll-padding-top: 94px }
+.skip-link:focus { z-index: 60 }
+.order-bar {
+  min-height: 44px; padding: 9px 5vw;
+  display: flex; align-items: center; justify-content: center;
+  gap: 20px; font: 15px/1.4 Arial, Helvetica, sans-serif;
+  background: #16372b; color: #fffaf0;
+}
+.order-bar strong { display: inline-flex; gap: 10px; align-items: center; letter-spacing: .01em }
+.order-bar strong::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #edbf83 }
+.order-bar a { color: #ffe2b4; font-size: 14px; text-decoration: underline; text-underline-offset: 4px }
+.order-bar a:hover { color: white }
+.order-bar .region { border-left: 1px solid #ffffff60; padding-left: 20px }
+.site-header {color:#172219; background: #faf7f0; font: 14px/1.3 Arial, Helvetica, sans-serif; gap:20px; z-index:20}
+.site-header .brand {flex-shrink:0; line-height: 1; color:#172219}
+.site-header .brand-mark {display:grid; color:#a74625;border-color:#a74625}
+.site-header nav {display:flex;align-items:center;gap:clamp(18px,2.15vw,34px);font-size:14px}
+.site-header nav a {padding:12px 0; white-space:nowrap; text-underline-offset:6px}
+.site-header nav a[aria-current="page"] {color:#993e21; text-decoration:underline; text-decoration-thickness:1px}
+.site-header nav a:hover, .site-header nav a:focus {color:#993e21;text-decoration:underline}
+.site-header .header-cta {background:#172219;color:white;white-space:nowrap;align-items:center}
+.site-header .header-cta:hover {background:#803b23}
+.site-header .header-cta span {font-size:14px}
+.site-header .brand-name {font-family:Georgia,"Times New Roman",serif}
+@media(max-width:960px){
+  html {scroll-padding-top:120px}
+  .site-header {height:auto;display:grid;grid-template-columns:auto 1fr;align-items:center;padding:13px 5vw 0;gap:6px 12px}
+  .site-header nav {grid-row:2;grid-column:1/-1;justify-content:space-between;gap:10px;max-width:640px;width:100%; justify-self:center}
+  .site-header .header-cta {justify-self:end;padding:12px 16px}
+  .site-header nav a {font-size:14px}
+}
+@media(max-width:620px){
+  .order-bar {gap:16px;min-height:40px;padding:8px 10px;font-size:14px}
+  .order-bar a {font-size:13px}
+  .order-bar .region {display:none}
+  .site-header {padding:12px 4.8vw 0;gap:5px 8px}
+  .site-header .brand {gap:8px}
+  .site-header .brand-mark {height:38px;width:38px;font-size:22px}
+  .site-header .brand-name {font-size:20px}
+  .site-header .brand-name small {font-size:6px}
+  .site-header nav a {font-size:13px}
+  .site-header .header-cta {padding:12px 13px; font-size:12px}
+  .site-header .header-cta span {display:none}
+  .site-header nav {gap:6px}
+}
+@media(max-width:365px){
+  .site-header nav a {font-size:12px}
+  .site-header .brand-name {font-size:18px}
+  .site-header .brand-name small {letter-spacing:.09em}
+  .site-header .header-cta {padding:12px 10px}
+  .order-bar {gap:10px;font-size:13px}
+  .order-bar a {font-size:12px}
+}
+@media(max-width:315px){
+ .site-header nav,.order-bar {flex-wrap:wrap}
+ .site-header .brand-mark {display:none}
+}
+@media(max-height:500px){.site-header{position:static}}
+
+footer nav{flex-wrap:wrap;row-gap:12px}footer>small{line-height:1.6;color:#c7cec7;font-size:11px}footer>p{color:#c7cec7}footer a:hover{text-decoration:underline;text-underline-offset:4px}
+    .piadina-card { display:block; height:100% }
+    .piadina-card:focus-visible { outline:3px solid #a74625; outline-offset:-4px }
+    .piadina-card strong { display:inline-flex; gap:18px; align-items:center; font-size:13px; color:#933d21; margin-top:16px; padding-bottom:5px; border-bottom:1px solid #aa684b }
+    .piadina-card:hover strong { color:#172219; border-color:currentColor }
+    .range .section-heading { margin-bottom:38px }
+    .range .section-heading>p { margin:0 }
+    .range .product-content p { font-size:14px; line-height:1.55 }
+    .range .photo-credit { font-size:11px; color:#5c584c }
+    @media(max-width:650px){.range .section-heading>p { margin-top:20px }}
   </style>
+  <meta name="referrer" content="no-referrer">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="order-bar" role="region" aria-label="Trade orders">
+    <strong>Now taking orders</strong>
+    <span class="region">Italian piadine for UK trade</span>
+    <a href="#contact">Place an order <span aria-hidden="true">↗</span></a>
+  </div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Phoenix80 home">
       <span class="brand-mark">P<small>80</small></span>
@@ -36,6 +112,7 @@
     <nav aria-label="Main navigation">
       <a href="#story">Our story</a>
       <a href="#range">Our range</a>
+      <a href="piadina.html">Piadine</a>
       <a href="#trade">For trade</a>
       <a href="#faq">FAQs</a>
     </nav>
@@ -45,7 +122,7 @@
   <main id="main">
     <section class="hero" id="home">
       <div class="hero-content">
-        <p class="eyebrow light">NOW TAKING ORDERS</p>
+        <p class="eyebrow light">FROM ITALY · FOR THE UK</p>
         <h1>Italian bakery craft,<br><em>thoughtfully</em> introduced<br>to Britain.</h1>
         <p class="hero-copy">Choose from three Italian piadine made in Riccione. Send us your preferred variety, quantity and delivery postcode for a trade price and delivery date.</p>
         <div class="hero-actions">
@@ -76,20 +153,26 @@
     <section class="section range" id="range">
       <div class="section-heading">
         <div><p class="eyebrow">THE COLLECTION</p><h2>Our Italian bakery range</h2></div>
-        <p>We’re taking orders for extra virgin olive oil, whole wheat and organic extra virgin olive oil piadine. For other bakery products, please ask about availability.</p>
+        <p>We’re taking trade orders for all three varieties of piadina. Please ask us about availability for artisan breads.</p>
       </div>
-      <p><a class="line-link" href="piadina.html">Explore our Italian piadine <span aria-hidden="true">↗</span></a></p>
       <div class="product-grid">
         <article class="product-card">
           <img src="lee-seunghyub--eL8zSavPjI-unsplash.jpg" alt="Freshly baked artisan bread loaves" loading="lazy">
           <div class="product-content"><span>01</span><h3>Artisan breads</h3><p>Characterful loaves selected for quality-led menus, counters and retail shelves.</p></div>
         </article>
         <article class="product-card">
-          <img src="caroline-badran-SEzxECAbw0s-unsplash.jpg" alt="A selection of bakery pastries and specialities" loading="lazy">
-          <div class="product-content"><span>02</span><h3>Bakery specialities</h3><p>Distinctive Italian-inspired products designed to bring variety and interest to your offer.</p></div>
+          <a class="piadina-card" href="piadina.html#collection" aria-label="Piadina – explore all three varieties">
+            <img src="riccione-folded-piadina.jpg" alt="Piadina folded around prosciutto, tomatoes and rocket" loading="lazy">
+            <div class="product-content">
+              <span>02</span>
+              <h3>Piadina</h3>
+              <p>Traditional Italian flatbread from Romagna. Warm it, fill it and fold it for a quick lunch.</p>
+              <strong>Explore all three varieties <b aria-hidden="true">↗</b></strong>
+            </div>
+          </a>
         </article>
       </div>
-      <p class="photo-credit">Illustrative photographs by Lee Seunghyub and Caroline Badran via Unsplash.</p>
+      <p class="photo-credit">Bread photograph by Lee Seunghyub on Unsplash · Piadina serving suggestion from La Piadineria di Riccione.</p>
     </section>
 
     <section class="section trade" id="trade">
@@ -147,7 +230,7 @@
   <footer>
     <a class="brand footer-brand" href="#home"><span class="brand-mark">P<small>80</small></span><span class="brand-name">Phoenix80<small>ITALIAN BAKERY IMPORTS</small></span></a>
     <p>Italian bakery products for UK food businesses.</p>
-    <nav aria-label="Footer navigation"><a href="#story">Our story</a><a href="#range">Our range</a><a href="#trade">For trade</a><a href="#faq">FAQs</a></nav>
+    <nav aria-label="Footer navigation"><a href="#story">Our story</a><a href="#range">Our range</a><a href="piadina.html">Piadine</a><a href="#trade">For trade</a><a href="#faq">FAQs</a></nav>
     <small>© 2026 Phoenix80. All rights reserved.</small>
   </footer>
 </body>
